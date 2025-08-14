@@ -27,5 +27,4 @@ elif op == "multiplicacion":
 elif op == "division":
     print("Resultado:", division(x, y))
 else:
-    print("Operación inválida")
-
+    print("Operación para nada válida")
